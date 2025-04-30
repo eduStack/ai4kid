@@ -1,6 +1,4 @@
-<img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px">
-
-Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。
+本项目整理少儿人工智能编程资源，方便教育者使用。
 
 本项目由 <a href="http://www.codelab.club/">CodeLab</a> 维护。
 
@@ -23,6 +21,7 @@ Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方�
 
 * [Claude Prompt engineering overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
 
+* [Pollinations.AI](https://pollinations.ai) - 免费、无需注册的生成式AI平台，支持图像、文本和音频生成。[集成指南](./PollinationsAI-Integration-Guide.md) | [图像生成演示](./PollinationsAI-Image-Demo.ipynb)
 
 ### 组织和社区
 
@@ -164,6 +163,3 @@ OpenBCI代表开源脑机接口（BCI）。我们为任何人提供一台计算�
 * 编程玩具车Sphero Indi，时代周刊评委2021年度「100个发明」。 https://sphero.com/pages/sphero-indi
 * Intelino 英荔诺智能小火车 https://www.intelino.cn/
 * https://learningmusic.ableton.com/zh-Hans/ 音乐创作之旅
-
-
-
